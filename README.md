@@ -1,7 +1,7 @@
 ## 💫 <b>About me</b>
 
 - Computer Engineering student at the **Costa Rica Institute of Technology (TEC)**  
-- Passionate about **software engineering**, **web platforms**, and **interactive systems (Unity/VR)**  
+- Passionate about Data Engineering, BI, and Data Analysis.
 - Currently contributing to university/community projects  
 
 <p>
