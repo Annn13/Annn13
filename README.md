@@ -68,7 +68,7 @@ I'm a Full Stack Developer and Programming student at Instituto Tecnológico de 
 </p>
 
 <p>
-  <a href="./assets/certificates/COMDES2025.pdf"><img src="https://img.shields.io/badge/COMPDES_2025-Participant-8A2BE2?style=for-the-badge&labelColor=1A1B27" alt="COMPDES 2025 — Participant"></a>
+  <a href="./assets/certificates/COMPDES2025.pdf"><img src="https://img.shields.io/badge/COMPDES_2025-Participant-8A2BE2?style=for-the-badge&labelColor=1A1B27" alt="COMPDES 2025 — Participant"></a>
   <br>
   18th Congress on Computing for Development (Guatemala)
 </p>
