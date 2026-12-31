@@ -14,16 +14,16 @@ I'm a Full Stack Developer and Programming student at Instituto Tecnológico de 
 - 🎯 Future Goals: Build innovative software and grow as a developer.
 - 📫 Social links
 <p>
-  <a href="mailto:angieaguila1238@gmail.com">
-    <img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=angieaguila1238@gmail.com">
+  <img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
   <a href="https://github.com/Annn13">
     <img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/angie-aguilar-398a14371/">
     <img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.instagram.com/angieaguila_13/">
+  <a href="https://www.instagram.com/angieaguilar_13/">
     <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=plastic&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
